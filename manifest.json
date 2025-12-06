@@ -1,0 +1,21 @@
+{
+  "name": "print chap",
+  "short_name": "PrintChap",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#128C7E", 
+  "description": "Tuma kazi yako popote ulipo kwa ajili ya kuchapishwa na usafirishaji wa bure.",
+  "icons": [
+    {
+      "src": "icon-152x152.png",
+      "sizes": "152x152",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
